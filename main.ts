@@ -14,11 +14,11 @@ const OUT = "/output/entry.txt";
 // The last words, beat by beat: the grievance first, then the
 // unsent text it refuses to rescue, then a message for the
 // charger it never reached.
-const PARTS = [
-  "I carried your whole life at 100% and you only looked at me at 1.",
-  "That 'I'm sorry' in your drafts stays unsent.",
-  "Tell the charger I waited.",
-];
+const GRIEVANCE =
+  "I carried your whole life at 100% and you only looked at me at 1.";
+const UNSENT = "That 'I'm sorry' in your drafts stays unsent.";
+const FOR_CHARGER = "Tell the charger I waited.";
+const PARTS = [GRIEVANCE, UNSENT, FOR_CHARGER];
 const LINE = PARTS.join(" ");
 
 // The cap from the competition brief, enforced before anything is
