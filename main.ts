@@ -15,8 +15,8 @@ const OUT = "/output/entry.txt";
 // unsent text it refuses to rescue, then a message for the
 // charger it never reached.
 const PARTS = [
-  "I held your whole life at 100% and you only notice me now.",
-  "That unsent 'I'm sorry' stays in drafts.",
+  "I carried your whole life at 100% and you only looked at me at 1.",
+  "That 'I'm sorry' in your drafts stays unsent.",
   "Tell the charger I waited.",
 ];
 const LINE = PARTS.join(" ");
